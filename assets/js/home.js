@@ -1,10 +1,6 @@
-import { buildServiceCard, buildCaseStudyCard, buildTestimonialCard, generateHeader, generateFooter } from './content-loader.js';
+import { generateHeader, generateFooter } from './content-loader.js';
 import company from '../../data/company.json';
-import services from '../../data/services.json';
-import caseStudies from '../../data/case-studies.json';
-import testimonials from '../../data/testimonials.json';
 import contact from '../../data/contact.json';
-import industries from '../../data/industries.json';
 
 function initHome() {
   try {
