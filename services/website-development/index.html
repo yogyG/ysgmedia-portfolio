@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Development Services in Nagpur &amp; Wardha | YSG Media</title>
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description"
+    content="Fast, mobile-friendly, SEO-ready website development services in Nagpur & Wardha by YSG Media. Custom business websites, landing pages, and e-commerce stores built to generate leads." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Website Development Services in Nagpur & Wardha | YSG Media" />
+  <meta property="og:description"
+    content="We design and develop fast, conversion-focused websites for businesses that want to grow online. Reach to Revenue with YSG Media." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ysgmedia.in/services/website-development/" />
+  <meta property="og:site_name" content="YSG Media" />
+
+  <link rel="canonical" href="https://ysgmedia.in/services/website-development/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Page-Specific Scoped Styles (Matches existing dark theme & purple accents) -->
+  <style>
+    .wd-section {
+      padding: var(--spacing-lg) var(--spacing-md);
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .wd-section-band {
+      background: var(--bg-secondary);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .wd-eyebrow {
+      color: var(--accent-primary);
+      font-weight: 600;
+      margin-bottom: var(--spacing-xs);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.9rem;
+    }
+
+    .wd-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: var(--spacing-md);
+      transition: var(--transition-smooth);
+    }
+
+    .wd-back-link:hover {
+      color: var(--accent-primary);
+      transform: translateX(-3px);
+    }
+
+    .wd-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--spacing-md);
+    }
+
+    .wd-grid-build {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--spacing-md);
+    }
+
+    .wd-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-lg);
+      align-items: center;
+    }
+
+    /* Timeline */
+    .wd-timeline {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: var(--spacing-sm);
+      position: relative;
+    }
+
+    .wd-timeline-step {
+      padding: var(--spacing-md);
+      border-radius: var(--border-radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border-muted);
+      position: relative;
+      transition: var(--transition-smooth);
+    }
+
+    .wd-timeline-step:hover {
+      border-color: rgba(168, 85, 247, 0.5);
+      transform: translateY(-4px);
+    }
+
+    .wd-step-num {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent-primary);
+      line-height: 1;
+      margin-bottom: var(--spacing-xs);
+    }
+
+    /* Tech Badges */
+    .wd-tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--spacing-sm);
+    }
+
+    .wd-tech-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.9rem 1.6rem;
+      border-radius: 50px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-muted);
+      color: var(--text-primary);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: var(--transition-smooth);
+    }
+
+    .wd-tech-badge:hover {
+      border-color: var(--accent-primary);
+      background: rgba(168, 85, 247, 0.1);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(168, 85, 247, 0.15);
+    }
+
+    /* Pricing Cards */
+    .wd-pricing-card {
+      padding: var(--spacing-lg) var(--spacing-md);
+      border-radius: var(--border-radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border-muted);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .wd-pricing-card.featured {
+      border: 2px solid var(--accent-primary);
+      background: linear-gradient(180deg, rgba(168, 85, 247, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
+      box-shadow: 0 0 30px rgba(168, 85, 247, 0.18);
+    }
+
+    .wd-popular-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+      color: white;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 5px 14px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+
+    .wd-feature-list {
+      list-style: none;
+      padding: 0;
+      margin: var(--spacing-md) 0 var(--spacing-lg);
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .wd-feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .wd-feature-list li span.check {
+      color: var(--accent-emerald);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* FAQ Accordion */
+    .wd-faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .wd-faq-item {
+      border-radius: var(--border-radius-sm);
+      background: var(--bg-card);
+      border: 1px solid var(--border-muted);
+      overflow: hidden;
+      transition: var(--transition-smooth);
+    }
+
+    .wd-faq-item.open {
+      border-color: rgba(168, 85, 247, 0.5);
+    }
+
+    .wd-faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      padding: 20px 24px;
+      text-align: left;
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .wd-faq-icon {
+      color: var(--accent-primary);
+      font-size: 1.4rem;
+      line-height: 1;
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .wd-faq-item.open .wd-faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .wd-faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s ease;
+    }
+
+    .wd-faq-item.open .wd-faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .wd-faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .wd-faq-panel-inner p {
+      padding: 0 24px 20px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .wd-grid-3,
+      .wd-grid-build {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .wd-timeline {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .wd-grid-3,
+      .wd-grid-build,
+      .wd-timeline,
+      .wd-two-col {
+        grid-template-columns: 1fr !important;
+      }
+
+      .wd-hero-h1 {
+        font-size: 2.3rem !important;
+      }
+    }
+  </style>
+
+  <!-- SEO Schemas -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Website Development Services",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "YSG Media",
+      "telephone": "+91 90216 59173",
+      "email": "ysgdigitalmedia@gmail.com",
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "near Purushottam Bazar, Adarsh Nagar, Zingabai Takli",
+          "addressLocality": "Nagpur",
+          "addressCountry": "IN"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "Meera Nagar",
+          "addressLocality": "Wardha",
+          "addressCountry": "IN"
+        }
+      ]
+    },
+    "areaServed": ["Nagpur", "Wardha", "India"],
+    "description": "Fast, mobile-friendly, SEO-ready websites designed to build trust and turn visitors into customers."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ysgmedia.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://ysgmedia.in/services/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Website Development"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How long does a website take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most business websites and high-converting landing pages take 7 to 14 days from discovery to launch, while custom e-commerce stores take 2 to 4 weeks depending on product count and features."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my website be mobile friendly?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every website we build follows a mobile-first responsive approach so it looks sharp, loads fast, and converts visitors seamlessly on phones, tablets, and desktops."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you provide hosting and domain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, we assist with domain registration, SSL certificate setup, fast cloud hosting configuration, and business email setup so everything is owned cleanly under your account."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you connect my website to ads and tracking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every YSG Media website is tracking-ready from day one with Meta Pixel, Google Analytics 4 (GA4), Google Tag Manager, and WhatsApp/form conversion events configured."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer maintenance after launch?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, we offer post-launch support and ongoing maintenance plans covering security updates, backups, speed checks, and content or offer updates."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin src="/assets/services_website_development-Fs8yDq9p.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/cursor-CDENLExy.js">
+  <link rel="modulepreload" crossorigin href="/assets/animation-engine-CbqucFaD.js">
+  <link rel="modulepreload" crossorigin href="/assets/contact-pTws1KmS.js">
+  <link rel="stylesheet" crossorigin href="/assets/premium-Cyg-7rSg.css">
+</head>
+
+<body>
+  <!-- Custom Cursor -->
+  <div id="custom-cursor" aria-hidden="true"></div>
+  <div id="custom-cursor-follower" aria-hidden="true"></div>
+
+  <!-- Global Header -->
+  <div id="header-mount">
+    <header class="global-header">
+      <div class="logo">
+        <a href="/"
+          style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 800; color: var(--text-primary); text-decoration: none;">YSG<span
+            style="color: var(--accent-primary);">MEDIA</span></a>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="/">Home</a>
+        <a href="/services/" class="active">Services</a>
+        <a href="/case-studies/">Case Studies</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+        <div class="mobile-actions">
+          <a href="/contact/" class="btn-primary">Book Free Consultation</a>
+          <a href="https://wa.me/message/TES4XUVEGSGBC1" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+              <path
+                d="M12.031 21.055c-1.579-.001-3.13-.42-4.498-1.214l-.322-.188-3.342.877.892-3.257-.206-.328c-.869-1.385-1.332-2.983-1.33-4.629.003-4.793 3.905-8.694 8.707-8.694 2.324.001 4.506.907 6.148 2.551 1.642 1.644 2.548 3.828 2.547 6.151-.004 4.792-3.906 8.691-8.596 8.731zm-6.177-3.916l1.97-.517.18.106c1.233.722 2.628 1.103 4.027 1.104 4.148-.002 7.525-3.379 7.527-7.528.001-2.008-.781-3.896-2.202-5.316-1.421-1.42-3.311-2.201-5.321-2.202-4.152-.002-7.529 3.376-7.531 7.528-.002 1.442.392 2.862 1.144 4.113l.117.195-.584 2.132-1.327-4.115zm10.597-6.52c-.227-.114-1.341-.663-1.549-.739-.208-.076-.359-.114-.511.114-.152.228-.583.739-.714.891-.131.152-.262.171-.489.057-.227-.114-.958-.353-1.825-1.129-.675-.604-1.13-1.35-1.261-1.578-.131-.228-.014-.351.1-.465.103-.102.227-.266.341-.399.114-.133.152-.228.227-.38.076-.152.038-.285-.019-.399-.057-.114-.511-1.235-.7-1.691-.184-.444-.372-.384-.511-.391-.131-.007-.282-.007-.434-.007s-.398.057-.607.285c-.208.228-.795.779-.795 1.899s.814 2.203.928 2.355c.114.152 1.606 2.451 3.889 3.436 2.283.985 2.283.665 2.699.627.416-.038 1.341-.551 1.53-1.083.189-.532.189-.988.132-1.083-.057-.095-.208-.152-.435-.266z">
+              </path>
+            </svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="/contact/" class="btn-primary">Book Free Consultation</a>
+        <a href="https://wa.me/message/TES4XUVEGSGBC1" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <path
+              d="M12.031 21.055c-1.579-.001-3.13-.42-4.498-1.214l-.322-.188-3.342.877.892-3.257-.206-.328c-.869-1.385-1.332-2.983-1.33-4.629.003-4.793 3.905-8.694 8.707-8.694 2.324.001 4.506.907 6.148 2.551 1.642 1.644 2.548 3.828 2.547 6.151-.004 4.792-3.906 8.691-8.596 8.731zm-6.177-3.916l1.97-.517.18.106c1.233.722 2.628 1.103 4.027 1.104 4.148-.002 7.525-3.379 7.527-7.528.001-2.008-.781-3.896-2.202-5.316-1.421-1.42-3.311-2.201-5.321-2.202-4.152-.002-7.529 3.376-7.531 7.528-.002 1.442.392 2.862 1.144 4.113l.117.195-.584 2.132-1.327-4.115zm10.597-6.52c-.227-.114-1.341-.663-1.549-.739-.208-.076-.359-.114-.511.114-.152.228-.583.739-.714.891-.131.152-.262.171-.489.057-.227-.114-.958-.353-1.825-1.129-.675-.604-1.13-1.35-1.261-1.578-.131-.228-.014-.351.1-.465.103-.102.227-.266.341-.399.114-.133.152-.228.227-.38.076-.152.038-.285-.019-.399-.057-.114-.511-1.235-.7-1.691-.184-.444-.372-.384-.511-.391-.131-.007-.282-.007-.434-.007s-.398.057-.607.285c-.208.228-.795.779-.795 1.899s.814 2.203.928 2.355c.114.152 1.606 2.451 3.889 3.436 2.283.985 2.283.665 2.699.627.416-.038 1.341-.551 1.53-1.083.189-.532.189-.988.132-1.083-.057-.095-.208-.152-.435-.266z">
+            </path>
+          </svg>
+          WhatsApp Us
+        </a>
+      </div>
+
+      <button class="hamburger" id="mobile-hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+  </div>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section
+      style="position: relative; overflow: hidden; background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%); padding: 72px 20px 64px 20px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.06);">
+      <div style="max-width: 960px; margin: 0 auto; position: relative; z-index: 2;">
+        <div>
+          <a href="/services/" class="wd-back-link">&larr; Back to Services</a>
+        </div>
+        <div
+          style="display: inline-block; padding: 6px 16px; background: rgba(168, 85, 247, 0.15); color: var(--accent-primary); border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-bottom: var(--spacing-sm); border: 1px solid rgba(168, 85, 247, 0.25);">
+          Website Development &bull; Reach to Revenue
+        </div>
+        <h1 class="wd-hero-h1 reveal-on-scroll"
+          style="font-size: clamp(2.3rem, 4.8vw, 3.8rem); margin-bottom: var(--spacing-md); color: white; line-height: 1.12;">
+          Websites That Don't Just Look Good, <span class="text-gradient">They Generate Leads</span>
+        </h1>
+        <p class="reveal-on-scroll delay-100"
+          style="color: var(--text-secondary); max-width: 700px; margin: 0 auto var(--spacing-lg) auto; font-size: 1.15rem; line-height: 1.65;">
+          We design and develop fast, conversion-focused websites for businesses that want to grow online.
+        </p>
+        <div class="reveal-on-scroll delay-200"
+          style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
+          <a href="#quote-form" class="btn-primary btn-pulse">Get a Free Quote</a>
+          <a href="https://wa.me/message/TES4XUVEGSGBC1" target="_blank" rel="noopener noreferrer"
+            class="btn-whatsapp whatsapp-breathe">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+              <path
+                d="M12.031 21.055c-1.579-.001-3.13-.42-4.498-1.214l-.322-.188-3.342.877.892-3.257-.206-.328c-.869-1.385-1.332-2.983-1.33-4.629.003-4.793 3.905-8.694 8.707-8.694 2.324.001 4.506.907 6.148 2.551 1.642 1.644 2.548 3.828 2.547 6.151-.004 4.792-3.906 8.691-8.596 8.731zm-6.177-3.916l1.97-.517.18.106c1.233.722 2.628 1.103 4.027 1.104 4.148-.002 7.525-3.379 7.527-7.528.001-2.008-.781-3.896-2.202-5.316-1.421-1.42-3.311-2.201-5.321-2.202-4.152-.002-7.529 3.376-7.531 7.528-.002 1.442.392 2.862 1.144 4.113l.117.195-.584 2.132-1.327-4.115zm10.597-6.52c-.227-.114-1.341-.663-1.549-.739-.208-.076-.359-.114-.511.114-.152.228-.583.739-.714.891-.131.152-.262.171-.489.057-.227-.114-.958-.353-1.825-1.129-.675-.604-1.13-1.35-1.261-1.578-.131-.228-.014-.351.1-.465.103-.102.227-.266.341-.399.114-.133.152-.228.227-.38.076-.152.038-.285-.019-.399-.057-.114-.511-1.235-.7-1.691-.184-.444-.372-.384-.511-.391-.131-.007-.282-.007-.434-.007s-.398.057-.607.285c-.208.228-.795.779-.795 1.899s.814 2.203.928 2.355c.114.152 1.606 2.451 3.889 3.436 2.283.985 2.283.665 2.699.627.416-.038 1.341-.551 1.53-1.083.189-.532.189-.988.132-1.083-.057-.095-.208-.152-.435-.266z">
+              </path>
+            </svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+
+      <!-- Ambient Purple Glow -->
+      <div
+        style="position: absolute; top: 15%; left: 10%; width: 320px; height: 320px; background: var(--accent-primary); filter: blur(150px); opacity: 0.14; border-radius: 50%; z-index: 1; pointer-events: none;">
+      </div>
+      <div
+        style="position: absolute; bottom: 10%; right: 10%; width: 280px; height: 280px; background: var(--accent-secondary); filter: blur(150px); opacity: 0.12; border-radius: 50%; z-index: 1; pointer-events: none;">
+      </div>
+    </section>
+
+    <!-- 2. WHAT WE BUILD -->
+    <section class="wd-section">
+      <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+        <div class="wd-eyebrow">Custom Solutions</div>
+        <h2 style="font-size: 2.5rem; color: white; margin-bottom: var(--spacing-sm);">What We Build</h2>
+        <p style="color: var(--text-secondary); max-width: 650px; margin: 0 auto;">
+          Every website is tailored to your industry, audience, and growth goals — engineered for speed, trust, and conversions.
+        </p>
+      </div>
+
+      <div class="wd-grid-build">
+        <div class="card-glass hover-lift reveal-on-scroll delay-100"
+          style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-xs);">🏢</div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: var(--spacing-xs);">Business / Corporate Websites</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Authority-building websites that establish instant credibility and convert B2B &amp; local visitors into inquiries.</p>
+        </div>
+
+        <div class="card-glass hover-lift reveal-on-scroll delay-200"
+          style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-xs);">⚡</div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: var(--spacing-xs);">Landing Pages for Ad Campaigns</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">High-converting, distraction-free pages tailored for Meta Ads and Google Ads traffic to lower your cost per lead.</p>
+        </div>
+
+        <div class="card-glass hover-lift reveal-on-scroll delay-300"
+          style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-xs);">🛒</div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: var(--spacing-xs);">E-commerce Stores</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Fast, seamless online storefronts with smooth checkout, payment gateway integration, and catalog management.</p>
+        </div>
+
+        <div class="card-glass hover-lift reveal-on-scroll delay-100"
+          style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-xs);">🌟</div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: var(--spacing-xs);">Portfolio &amp; Personal Brand Websites</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Clean, memorable digital showcases for founders, consultants, creators, and coaches looking to attract clients.</p>
+        </div>
+
+        <div class="card-glass hover-lift reveal-on-scroll delay-200"
+          style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-xs);">🏥</div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: var(--spacing-xs);">Doctor / Clinic Websites</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Patient-friendly healthcare websites featuring treatment details, doctor profiles, and instant appointment booking.</p>
+        </div>
+
+        <div class="card-glass hover-lift reveal-on-scroll delay-300"
+          style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-xs);">🔑</div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: var(--spacing-xs);">Real Estate &amp; Service Business Websites</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Property showcases, project galleries, and local service websites engineered to capture qualified site-visit calls.</p>
+        </div>
+
+        <div class="card-glass hover-lift reveal-on-scroll delay-100"
+          style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-xs);">🔄</div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: var(--spacing-xs);">Website Redesign &amp; Revamp</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Transform outdated, slow websites into modern, mobile-ready, high-converting growth engines without losing SEO equity.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURES INCLUDED -->
+    <section class="wd-section-band">
+      <div class="wd-section">
+        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+          <div class="wd-eyebrow">Everything You Need</div>
+          <h2 style="font-size: 2.5rem; color: white; margin-bottom: var(--spacing-sm);">Features Included in Every Build</h2>
+          <p style="color: var(--text-secondary); max-width: 640px; margin: 0 auto;">
+            No barebones templates — your website ships complete with speed, SEO, and full ad tracking out of the box.
+          </p>
+        </div>
+
+        <div class="wd-grid-3">
+          <div class="card-glass hover-lift reveal-on-scroll delay-100"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">📱</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">Mobile-First Responsive Design</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Flawless layouts across smartphones, tablets, and desktops.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-200"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">⚡</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">Fast Loading Speed</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Clean code and optimized media for sub-second load times and lower bounce rates.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-300"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">🔍</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">On-Page SEO Setup</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Semantic headings, meta tags, schema markup, and clean URLs for Google rankings.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-100"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">💬</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">Lead Capture &amp; WhatsApp Integration</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Frictionless inquiry forms and instant click-to-WhatsApp buttons placed strategically.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-200"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">📊</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">Meta Pixel, GA4 &amp; Tag Manager</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Full conversion and event tracking ready for paid ad campaigns from day one.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-300"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">📍</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">Google Maps &amp; Business Integration</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Embedded directions and local business profile signals to drive local footfall.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-100"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">🔒</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">SSL, Hosting &amp; Domain Support</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">HTTPS security, DNS configuration, and reliable hosting guidance handled end to end.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-200"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">🛠️</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">Easy-to-Manage Admin Panel</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Update text, images, offers, and products anytime without touching code.</p>
+            </div>
+          </div>
+
+          <div class="card-glass hover-lift reveal-on-scroll delay-300"
+            style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: var(--bg-card); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 14px;">
+            <div style="font-size: 1.75rem; line-height: 1;">📣</div>
+            <div>
+              <h3 style="color: white; font-size: 1.1rem; margin-bottom: 4px;">Social Media Integration</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Open Graph previews, social links, and Instagram/Facebook feed connections.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR PROCESS (5-STEP TIMELINE) -->
+    <section class="wd-section">
+      <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+        <div class="wd-eyebrow">How We Work</div>
+        <h2 style="font-size: 2.5rem; color: white; margin-bottom: var(--spacing-sm);">Our 5-Step Development Process</h2>
+        <p style="color: var(--text-secondary); max-width: 620px; margin: 0 auto;">
+          A transparent, milestone-driven workflow designed to take your website from concept to live leads quickly.
+        </p>
+      </div>
+
+      <div class="wd-timeline">
+        <div class="wd-timeline-step reveal-on-scroll delay-100">
+          <div class="wd-step-num">01</div>
+          <h3 style="color: white; font-size: 1.15rem; margin-bottom: 8px;">Discovery &amp; Strategy</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.55; margin: 0;">Understand your business, target audience, competitors, and conversion goals.</p>
+        </div>
+
+        <div class="wd-timeline-step reveal-on-scroll delay-200">
+          <div class="wd-step-num">02</div>
+          <h3 style="color: white; font-size: 1.15rem; margin-bottom: 8px;">Design &amp; Wireframes</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.55; margin: 0;">Structure persuasive page flows, clear CTAs, and modern visual layouts for review.</p>
+        </div>
+
+        <div class="wd-timeline-step reveal-on-scroll delay-300">
+          <div class="wd-step-num">03</div>
+          <h3 style="color: white; font-size: 1.15rem; margin-bottom: 8px;">Development</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.55; margin: 0;">Clean, responsive coding with SEO markup, lead forms, and tracking integrations.</p>
+        </div>
+
+        <div class="wd-timeline-step reveal-on-scroll delay-100">
+          <div class="wd-step-num">04</div>
+          <h3 style="color: white; font-size: 1.15rem; margin-bottom: 8px;">Testing &amp; Launch</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.55; margin: 0;">Speed checks, mobile QA across devices, SSL setup, and smooth live deployment.</p>
+        </div>
+
+        <div class="wd-timeline-step reveal-on-scroll delay-200">
+          <div class="wd-step-num">05</div>
+          <h3 style="color: white; font-size: 1.15rem; margin-bottom: 8px;">Support &amp; Optimization</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.55; margin: 0;">Post-launch care, analytics monitoring, and conversion refinements as traffic grows.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WHY CHOOSE YSG MEDIA -->
+    <section class="wd-section-band">
+      <div class="wd-section">
+        <div class="wd-two-col">
+          <div class="reveal-on-scroll">
+            <div class="wd-eyebrow">Reach to Revenue</div>
+            <h2 style="font-size: 2.5rem; color: white; margin-bottom: var(--spacing-sm);">Why Choose YSG Media?</h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.65; margin-bottom: var(--spacing-md);">
+              Most web developers only focus on aesthetics. Because we are a performance marketing agency first, we build every page to convert ad clicks and organic searches into real business revenue.
+            </p>
+            <div style="padding: var(--spacing-md); border-radius: var(--border-radius-md); background: rgba(168, 85, 247, 0.08); border: 1px solid rgba(168, 85, 247, 0.25);">
+              <div style="font-family: var(--font-heading); font-weight: 700; color: white; font-size: 1.1rem; margin-bottom: 4px;">
+                Built for Paid Ads &amp; Organic Growth
+              </div>
+              <p style="color: var(--text-secondary); font-size: 0.92rem; margin: 0;">
+                Whether you run Meta Ads, Google Ads, or Local SEO in Nagpur &amp; Wardha, your website works as a 24/7 sales machine.
+              </p>
+            </div>
+          </div>
+
+          <div class="reveal-on-scroll delay-200" style="display: flex; flex-direction: column; gap: 14px;">
+            <div class="card-glass" style="padding: 18px 20px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 12px;">
+              <span style="color: var(--accent-emerald); font-weight: 700; font-size: 1.2rem;">✓</span>
+              <div>
+                <h3 style="color: white; font-size: 1.05rem; margin-bottom: 2px;">Marketing-First Approach</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">We build websites with ads, buyer psychology, and lead conversions in mind.</p>
+              </div>
+            </div>
+
+            <div class="card-glass" style="padding: 18px 20px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 12px;">
+              <span style="color: var(--accent-emerald); font-weight: 700; font-size: 1.2rem;">✓</span>
+              <div>
+                <h3 style="color: white; font-size: 1.05rem; margin-bottom: 2px;">Tracking-Ready From Day One</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Meta Pixel, GA4, and Google Tag Manager wired in so no conversion goes unmeasured.</p>
+              </div>
+            </div>
+
+            <div class="card-glass" style="padding: 18px 20px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 12px;">
+              <span style="color: var(--accent-emerald); font-weight: 700; font-size: 1.2rem;">✓</span>
+              <div>
+                <h3 style="color: white; font-size: 1.05rem; margin-bottom: 2px;">Transparent Pricing</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Clear deliverables and upfront project quotes with zero hidden surprises.</p>
+              </div>
+            </div>
+
+            <div class="card-glass" style="padding: 18px 20px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 12px;">
+              <span style="color: var(--accent-emerald); font-weight: 700; font-size: 1.2rem;">✓</span>
+              <div>
+                <h3 style="color: white; font-size: 1.05rem; margin-bottom: 2px;">Fast Delivery</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Rapid turnaround so you can launch campaigns and start capturing leads sooner.</p>
+              </div>
+            </div>
+
+            <div class="card-glass" style="padding: 18px 20px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-muted); display: flex; align-items: flex-start; gap: 12px;">
+              <span style="color: var(--accent-emerald); font-weight: 700; font-size: 1.2rem;">✓</span>
+              <div>
+                <h3 style="color: white; font-size: 1.05rem; margin-bottom: 2px;">Post-Launch Support</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">Reliable technical assistance, updates, and optimization even after go-live.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TECHNOLOGIES WE WORK WITH -->
+    <section class="wd-section" style="text-align: center;">
+      <div class="wd-eyebrow">Modern Tech Stack</div>
+      <h2 style="font-size: 2.3rem; color: white; margin-bottom: var(--spacing-sm);">Technologies We Work With</h2>
+      <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto var(--spacing-md);">
+        We pick the right platform for your speed, budget, and scalability goals.
+      </p>
+
+      <div class="wd-tech-list reveal-on-scroll">
+        <div class="wd-tech-badge"><span>🌐</span> WordPress</div>
+        <div class="wd-tech-badge"><span>🛍️</span> Shopify</div>
+        <div class="wd-tech-badge"><span>⚛️</span> React</div>
+        <div class="wd-tech-badge"><span>🎨</span> Webflow</div>
+        <div class="wd-tech-badge"><span>💻</span> HTML / CSS / JS</div>
+      </div>
+    </section>
+
+    <!-- 7. PRICING / PACKAGES -->
+    <section class="wd-section-band" id="pricing">
+      <div class="wd-section">
+        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+          <div class="wd-eyebrow">Packages</div>
+          <h2 style="font-size: 2.5rem; color: white; margin-bottom: var(--spacing-sm);">Website Development Packages</h2>
+          <p style="color: var(--text-secondary); max-width: 620px; margin: 0 auto;">
+            Flexible plans tailored to your business stage. Starting placeholder estimates below can be customized to your scope.
+          </p>
+        </div>
+
+        <div class="wd-grid-3">
+          <!-- EDITABLE PLACEHOLDER PACKAGE 1: Starter -->
+          <div class="wd-pricing-card hover-lift reveal-on-scroll delay-100">
+            <h3 style="color: white; font-size: 1.4rem; margin-bottom: 6px;">Starter</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Ideal for local businesses, clinics, and personal brands getting online fast.</p>
+            <!-- Edit price below -->
+            <div style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: white; margin-bottom: 4px;">
+              ₹9,999 <span style="font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">onwards*</span>
+            </div>
+            <!-- Edit features below -->
+            <ul class="wd-feature-list">
+              <li><span class="check">✓</span> Up to 5 Custom Responsive Pages</li>
+              <li><span class="check">✓</span> Mobile-First &amp; Fast-Loading Layout</li>
+              <li><span class="check">✓</span> Lead Form &amp; WhatsApp Chat Integration</li>
+              <li><span class="check">✓</span> Basic On-Page SEO &amp; Google Maps</li>
+              <li><span class="check">✓</span> SSL Certificate &amp; Launch Setup</li>
+            </ul>
+            <a href="#quote-form" class="btn-outline wd-pkg-btn" data-package="Starter" style="width: 100%;">Get Started</a>
+          </div>
+
+          <!-- EDITABLE PLACEHOLDER PACKAGE 2: Business (Most Popular) -->
+          <div class="wd-pricing-card featured hover-lift reveal-on-scroll delay-200">
+            <div class="wd-popular-badge">Most Popular</div>
+            <h3 style="color: white; font-size: 1.4rem; margin-bottom: 6px;">Business</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Built for growing businesses running Meta/Google Ads and focusing on lead generation.</p>
+            <!-- Edit price below -->
+            <div style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: white; margin-bottom: 4px;">
+              ₹19,999 <span style="font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">onwards*</span>
+            </div>
+            <!-- Edit features below -->
+            <ul class="wd-feature-list">
+              <li><span class="check">✓</span> Up to 10 Conversion-Focused Pages</li>
+              <li><span class="check">✓</span> Custom UI/UX + Ad-Ready Landing Page</li>
+              <li><span class="check">✓</span> Meta Pixel, GA4 &amp; Tag Manager Setup</li>
+              <li><span class="check">✓</span> Full On-Page SEO + Schema Markup</li>
+              <li><span class="check">✓</span> Easy-to-Manage Admin Panel (CMS)</li>
+              <li><span class="check">✓</span> 30 Days Post-Launch Support</li>
+            </ul>
+            <a href="#quote-form" class="btn-primary btn-pulse wd-pkg-btn" data-package="Business" style="width: 100%;">Get Started</a>
+          </div>
+
+          <!-- EDITABLE PLACEHOLDER PACKAGE 3: Premium -->
+          <div class="wd-pricing-card hover-lift reveal-on-scroll delay-300">
+            <h3 style="color: white; font-size: 1.4rem; margin-bottom: 6px;">Premium</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Complete custom web apps, e-commerce stores, and high-scale multi-location sites.</p>
+            <!-- Edit price below -->
+            <div style="font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: white; margin-bottom: 4px;">
+              ₹34,999 <span style="font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">onwards*</span>
+            </div>
+            <!-- Edit features below -->
+            <ul class="wd-feature-list">
+              <li><span class="check">✓</span> Unlimited Pages / E-Commerce Catalog</li>
+              <li><span class="check">✓</span> Payment Gateway &amp; Order Workflows</li>
+              <li><span class="check">✓</span> Advanced Server-Side CAPI &amp; CRM Sync</li>
+              <li><span class="check">✓</span> Dedicated Speed &amp; Core Web Vitals Tuning</li>
+              <li><span class="check">✓</span> Priority Support &amp; Maintenance Plan</li>
+            </ul>
+            <a href="#quote-form" class="btn-outline wd-pkg-btn" data-package="Premium" style="width: 100%;">Get Started</a>
+          </div>
+        </div>
+
+        <p style="text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin-top: var(--spacing-md);">
+          * Placeholder starting estimates — final pricing depends on pages, custom integrations, and timeline.
+        </p>
+      </div>
+    </section>
+
+    <!-- 8. FAQ (ACCORDION) -->
+    <section class="wd-section">
+      <div style="max-width: 820px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+          <div class="wd-eyebrow">Got Questions?</div>
+          <h2 style="font-size: 2.5rem; color: white; margin-bottom: var(--spacing-sm);">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="wd-faq-list" id="wd-faq-accordion">
+          <div class="wd-faq-item open">
+            <button type="button" class="wd-faq-trigger" aria-expanded="true">
+              <span>How long does a website take?</span>
+              <span class="wd-faq-icon">+</span>
+            </button>
+            <div class="wd-faq-panel">
+              <div class="wd-faq-panel-inner">
+                <p>Most standard business websites and campaign landing pages are completed within 7 to 14 days from kickoff. Larger corporate or e-commerce builds typically take 2 to 4 weeks depending on content readiness and integrations.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wd-faq-item">
+            <button type="button" class="wd-faq-trigger" aria-expanded="false">
+              <span>Will my website be mobile friendly?</span>
+              <span class="wd-faq-icon">+</span>
+            </button>
+            <div class="wd-faq-panel">
+              <div class="wd-faq-panel-inner">
+                <p>Yes, 100%. Over 80% of local traffic and ad clicks come from smartphones, so every site we build is mobile-first, tested across mobile, tablet, and desktop screen sizes, and optimized for fast mobile loading.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wd-faq-item">
+            <button type="button" class="wd-faq-trigger" aria-expanded="false">
+              <span>Do you provide hosting and domain?</span>
+              <span class="wd-faq-icon">+</span>
+            </button>
+            <div class="wd-faq-panel">
+              <div class="wd-faq-panel-inner">
+                <p>Yes. We help you choose, register, and configure your domain, SSL security certificate, and high-speed hosting so everything is set up smoothly under your full ownership.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wd-faq-item">
+            <button type="button" class="wd-faq-trigger" aria-expanded="false">
+              <span>Can you connect my website to ads and tracking?</span>
+              <span class="wd-faq-icon">+</span>
+            </button>
+            <div class="wd-faq-panel">
+              <div class="wd-faq-panel-inner">
+                <p>Absolutely. Every website we develop is tracking-ready from day one — including Meta Pixel, Google Analytics 4 (GA4), Google Tag Manager, form submission events, and WhatsApp click tracking.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wd-faq-item">
+            <button type="button" class="wd-faq-trigger" aria-expanded="false">
+              <span>Do you offer maintenance after launch?</span>
+              <span class="wd-faq-icon">+</span>
+            </button>
+            <div class="wd-faq-panel">
+              <div class="wd-faq-panel-inner">
+                <p>Yes. We provide post-launch support and ongoing maintenance plans covering backups, security checks, plugin/code updates, and quick page or offer updates whenever your business needs them.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. QUOTE FORM & FINAL CTA BANNER -->
+    <section class="wd-section-band" id="quote-form">
+      <div class="wd-section">
+        <div class="wd-two-col" style="align-items: start;">
+          <!-- Final CTA Banner & Nagpur/Wardha Contact Details -->
+          <div class="reveal-on-scroll">
+            <div class="wd-eyebrow">Reach to Revenue</div>
+            <h2 style="font-size: 2.6rem; color: white; margin-bottom: var(--spacing-sm); line-height: 1.15;">
+              Ready to Build Your Website?
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.65; margin-bottom: var(--spacing-md);">
+              Let's build a fast, SEO-ready website that turns your visitors into qualified inquiries and paying customers.
+            </p>
+
+            <div style="display: flex; gap: var(--spacing-sm); flex-wrap: wrap; margin-bottom: var(--spacing-lg);">
+              <a href="/contact/" class="btn-primary btn-pulse">Book a Free Consultation</a>
+              <a href="https://wa.me/message/TES4XUVEGSGBC1" target="_blank" rel="noopener noreferrer"
+                class="btn-whatsapp">WhatsApp Us</a>
+            </div>
+
+            <div style="border-top: 1px solid var(--border-muted); padding-top: var(--spacing-md); display: flex; flex-direction: column; gap: 12px;">
+              <p style="color: var(--text-secondary); margin: 0;">
+                <strong style="color: white;">Phone:</strong> +91 90216 59173
+              </p>
+              <p style="color: var(--text-secondary); margin: 0;">
+                <strong style="color: white;">Email:</strong> ysgdigitalmedia@gmail.com
+              </p>
+              <p style="color: var(--text-secondary); margin: 0;">
+                <strong style="color: white;">Nagpur Office:</strong> near Purushottam Bazar, Adarsh Nagar, Zingabai Takli, Nagpur
+              </p>
+              <p style="color: var(--text-secondary); margin: 0;">
+                <strong style="color: white;">Wardha Office:</strong> Meera Nagar, Wardha, India
+              </p>
+            </div>
+          </div>
+
+          <!-- Quote Form -->
+          <div class="card-glass reveal-on-scroll delay-200"
+            style="background: var(--bg-card); padding: var(--spacing-lg); border-radius: var(--border-radius-md); box-shadow: var(--shadow-card); border: 1px solid var(--border-muted);">
+            <h3 style="color: white; font-size: 1.6rem; margin-bottom: 6px;">Get a Free Website Quote</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: var(--spacing-md);">
+              Tell us about your project and we'll get back to you within 24 hours.
+            </p>
+            <form id="contact-form" style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+              <!-- Anti-Spam Honeypot Field -->
+              <input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off"
+                aria-hidden="true" />
+              <input type="hidden" name="service" value="Website Development" />
+              <div>
+                <label for="name" style="display: block; margin-bottom: 0.4rem; font-weight: 500; font-size: 0.9rem;">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" maxlength="100" required
+                  style="width: 100%; padding: 0.8rem; background: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-muted); border-radius: var(--border-radius-sm); font-family: var(--font-body);" />
+              </div>
+              <div>
+                <label for="email" style="display: block; margin-bottom: 0.4rem; font-weight: 500; font-size: 0.9rem;">Email or Phone</label>
+                <input type="text" id="email" name="email" placeholder="you@company.com / +91..." maxlength="100" required
+                  style="width: 100%; padding: 0.8rem; background: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-muted); border-radius: var(--border-radius-sm); font-family: var(--font-body);" />
+              </div>
+              <div>
+                <label for="package" style="display: block; margin-bottom: 0.4rem; font-weight: 500; font-size: 0.9rem;">Package / Website Type</label>
+                <select id="package" name="package"
+                  style="width: 100%; padding: 0.8rem; background: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-muted); border-radius: var(--border-radius-sm); font-family: var(--font-body);">
+                  <option value="Starter">Starter Website</option>
+                  <option value="Business" selected>Business Website (Most Popular)</option>
+                  <option value="Premium">Premium / E-Commerce Website</option>
+                  <option value="Landing Page">Ad Campaign Landing Page</option>
+                  <option value="Redesign">Website Redesign &amp; Revamp</option>
+                </select>
+              </div>
+              <div>
+                <label for="query" style="display: block; margin-bottom: 0.4rem; font-weight: 500; font-size: 0.9rem;">Project Details</label>
+                <textarea id="query" name="query" placeholder="Tell us about your business and what kind of website you need..." maxlength="2000" required
+                  style="width: 100%; padding: 0.8rem; background: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-muted); border-radius: var(--border-radius-sm); font-family: var(--font-body); min-height: 110px; resize: vertical;"></textarea>
+              </div>
+              <button type="submit" id="submit-button" class="btn-primary btn-pulse" style="width: 100%;">Request Free Quote</button>
+              <p id="form-status" style="margin-top: 0.4rem; font-weight: 500; font-size: 0.9rem;"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <div id="footer-mount">
+    <footer style="background-color: var(--bg-secondary); color: var(--text-light); padding: var(--spacing-lg);">
+      <div
+        style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg);">
+        <div>
+          <h2 style="color: white; margin-bottom: var(--spacing-sm);">YSG<span
+              style="color: var(--accent-primary);">MEDIA</span></h2>
+          <p style="color: var(--text-secondary); margin-bottom: var(--spacing-sm);">Reach to Revenue &mdash; We help businesses across India grow with performance marketing, websites &amp; data-driven strategies.</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">&copy; 2026 YSG Media. All Rights Reserved.</p>
+        </div>
+        <div>
+          <h3 style="color: white; margin-bottom: var(--spacing-sm);">Quick Links</h3>
+          <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 0.5rem;"><a href="/" style="color: var(--text-secondary); text-decoration: none;">Home</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="/services/" style="color: var(--text-secondary); text-decoration: none;">Services</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="/services/website-development/" style="color: var(--text-secondary); text-decoration: none;">Website Development</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="/case-studies/" style="color: var(--text-secondary); text-decoration: none;">Case Studies</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="/blog/" style="color: var(--text-secondary); text-decoration: none;">Blog</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="/about/" style="color: var(--text-secondary); text-decoration: none;">About</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="/contact/" style="color: var(--text-secondary); text-decoration: none;">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="color: white; margin-bottom: var(--spacing-sm);">Contact Us</h3>
+          <p style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">+91 90216 59173</p>
+          <p style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">ysgdigitalmedia@gmail.com</p>
+          <p style="margin-bottom: 0.5rem; display: flex; align-items: flex-start; gap: 8px; color: var(--text-secondary);">Meera Nagar, Wardha, India</p>
+          <p style="display: flex; align-items: flex-start; gap: 8px; color: var(--text-secondary);">near Purushottam Bazar, Adarsh Nagar, Zingabai Takli, Nagpur</p>
+          <div style="margin-top: 1.5rem; display: flex; gap: 1.2rem;">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/ysg.media" target="_blank" rel="noopener noreferrer"
+              style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='#E1306C'"
+              onmouseout="this.style.color='var(--text-secondary)'">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/profile.php?id=61585089676446" target="_blank" rel="noopener noreferrer"
+              style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='#1877F2'"
+              onmouseout="this.style.color='var(--text-secondary)'">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <!-- Google My Business -->
+            <a href="https://share.google/7E7rDmq5rpJrRswRy" target="_blank" rel="noopener noreferrer"
+              style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='#4285F4'"
+              onmouseout="this.style.color='var(--text-secondary)'">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.6h5.4c-.2 1.2-1 2.3-2 3v2.5h3.3c1.9-1.8 3-4.5 3-7.5z"></path>
+                <path
+                  d="M12 22c2.7 0 4.9-.9 6.6-2.4l-3.3-2.5c-.9.6-2 1-3.3 1-2.5 0-4.7-1.7-5.5-4H3v2.6C4.7 20 8.1 22 12 22z">
+                </path>
+                <path d="M6.5 14.1c-.2-.6-.3-1.3-.3-2.1s.1-1.5.3-2.1V7.3H3C2.4 8.6 2 10.2 2 12s.4 3.4 1 4.7l3.5-2.6z">
+                </path>
+                <path
+                  d="M12 5.8c1.5 0 2.8.5 3.8 1.5l2.8-2.8C16.9 2.7 14.7 1.8 12 1.8 8.1 1.8 4.7 3.8 3 7.3l3.5 2.6c.8-2.3 3-4.1 5.5-4.1z">
+                </path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Core Scripts -->
+</body>
+
+</html>
