@@ -1,14 +1,15 @@
 {
   "name": "Nagpur",
   "slug": "nagpur",
-  "title": "YSG Media | Best Digital Marketing Agency in Nagpur",
-  "meta_description": "Looking for the best digital marketing agency in Nagpur? YSG Media helps local businesses in Nagpur scale their leads and sales with proven Meta Ads, Google Ads and SEO strategies.",
+  "custom_page": true,
+  "title": "Digital Marketing Agency in Nagpur | YSG Media",
+  "meta_description": "Performance marketing, Meta Ads, Google Ads and social media for Nagpur businesses. 50+ clients served. Book a free consultation with YSG Media.",
   "canonical_url": "https://ysgmedia.in/nagpur/",
-  "og_title": "YSG Media | Best Digital Marketing Agency in Nagpur",
-  "og_description": "Looking for the best digital marketing agency in Nagpur? YSG Media helps local businesses in Nagpur scale their leads and sales with proven Meta Ads, Google Ads and SEO strategies.",
+  "og_title": "Digital Marketing Agency in Nagpur | YSG Media",
+  "og_description": "Performance marketing, Meta Ads, Google Ads and social media for Nagpur businesses. 50+ clients served. Book a free consultation with YSG Media.",
   "og_type": "website",
   "hero_badge": "Digital Marketing Agency",
-  "hero_tagline": "We help businesses in Nagpur grow with performance marketing, Meta & Google Ads, social media management & data-driven strategies that deliver real results.",
+  "hero_tagline": "Helping Nagpur businesses capture high-intent customers and scale revenue with performance marketing, Meta Ads, Google Ads, and social media management.",
   "priority": 0.8,
   "changefreq": "monthly"
 }
