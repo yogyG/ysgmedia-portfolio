@@ -7,6 +7,10 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 html, body {
   overflow-x: hidden;
   max-width: 100vw;
@@ -431,4 +435,39 @@ a {
     scroll-snap-align: center;
   }
 }
+
+/* ==========================================================================
+   SERVICES GRID RESPONSIVENESS & CLICKABLE CARD UTILITY
+   ========================================================================== */
+#services-grid,
+#page-services-grid {
+  grid-template-columns: repeat(4, 1fr) !important;
+}
+
+@media (max-width: 1024px) {
+  #services-grid,
+  #page-services-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  #services-grid,
+  #page-services-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.service-card-clickable {
+  position: relative;
+  cursor: pointer;
+}
+
+.service-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
 

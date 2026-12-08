@@ -47,5 +47,12 @@
     "description": "Conversion tracking, analytics setup & performance reporting.",
     "icon": "📊",
     "ctaText": "Learn More"
+  },
+  {
+    "id": "website-development",
+    "title": "Website Development",
+    "description": "Fast, mobile-friendly, SEO-ready websites designed to build trust and turn visitors into customers.",
+    "icon": "💻",
+    "ctaText": "Learn More"
   }
 ]

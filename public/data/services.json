@@ -103,5 +103,20 @@
       "Interactive Google Looker Studio Dashboards",
       "Monthly KPI Performance Audits"
     ]
+  },
+  {
+    "id": "website-development",
+    "title": "Website Development",
+    "description": "Fast, mobile-friendly, SEO-ready websites designed to build trust and turn visitors into customers.",
+    "icon": "💻",
+    "ctaText": "Learn More",
+    "details": "We design and develop fast, conversion-focused websites built with ads, SEO, and lead generation in mind from day one.",
+    "deliverables": [
+      "Mobile-first responsive design",
+      "On-page SEO & speed optimization",
+      "Lead capture forms & WhatsApp integration",
+      "Meta Pixel, GA4 & Tag Manager setup",
+      "Post-launch support & maintenance"
+    ]
   }
 ]
