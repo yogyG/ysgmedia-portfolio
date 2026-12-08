@@ -30,7 +30,7 @@ export default defineConfig({
         services_meta_ads: resolve(__dirname, 'services/meta-ads.html'),
         services_social_media: resolve(__dirname, 'services/social-media-management.html'),
         services_website_development: resolve(__dirname, 'services/website-development/index.html'),
-                city_amravati: resolve(__dirname, 'amravati/index.html'),
+        city_amravati: resolve(__dirname, 'amravati/index.html'),
         city_chandrapur: resolve(__dirname, 'chandrapur/index.html'),
         city_nagpur: resolve(__dirname, 'nagpur/index.html'),
         city_wadi: resolve(__dirname, 'wadi/index.html'),

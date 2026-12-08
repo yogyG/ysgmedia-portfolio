@@ -184,6 +184,10 @@ def build_city_pages(cities):
         out_dir.mkdir(parents=True, exist_ok=True)
         out_file = out_dir / "index.html"
 
+        if city.get("custom_page") and out_file.exists():
+            print(f"  [SKIP] /{slug}/index.html (custom SEO page preserved)")
+            continue
+
         html_output = template.render(
             city=city,
             base_path="..",
